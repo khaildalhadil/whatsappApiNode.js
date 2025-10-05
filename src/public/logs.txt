@@ -1,0 +1,45 @@
+[
+  {
+    from: '51123456789',
+    id: 'wamid.HBgLNTE5NDM2NjI5NjQVAgASGBQzQUNCODUzN0U1QkU5MkZENTFBQwA=',
+    Timestamp: '1660362642',
+    type: 'text',
+    text: { body: 'hola ...' },
+    interactive: null,
+    image: null,
+    audio: null,
+    video: null,
+    document: null,
+    sticker: null,
+    location: null,
+    contacts: null,
+    system: null
+  }
+]
+[
+  {
+    from: '96894848101',
+    id: 'wamid.HBgLOTY4OTQ4NDgxMDEVAgASGBQzRkQyM0UwRjcxNDcxNjA4NjhFMwA=',
+    timestamp: '1759633039',
+    text: { body: 'test' },
+    type: 'text'
+  }
+]
+[
+  {
+    from: '96894848101',
+    id: 'wamid.HBgLOTY4OTQ4NDgxMDEVAgASGBQzRjE4RUU2MjY4MTAxODI5NDlEQgA=',
+    timestamp: '1759633099',
+    text: { body: 'سلام عليكم خالد' },
+    type: 'text'
+  }
+]
+[
+  {
+    from: '96894848101',
+    id: 'wamid.HBgLOTY4OTQ4NDgxMDEVAgASGBQzRjZERUJGMUZFQzE4ODJGMzI1RgA=',
+    timestamp: '1759635599',
+    text: { body: 'علام' },
+    type: 'text'
+  }
+]
